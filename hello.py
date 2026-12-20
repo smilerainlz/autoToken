@@ -553,6 +553,7 @@ def process(client, username, password, loginType, isCheckDiamond, isGetSecurity
         client(label="确定").click()
         # 重新登录
         login(client, username, loginType, appType, openAJS)
+    time.sleep(5)
     if isCheckDiamond == "true":
         getDiamond(client)
     if isGetSecurityPacket >= 1:
